@@ -4,20 +4,16 @@ ESP32 tabanlı **TUKA Game System** firmware ve OTA güncelleme deposu.
 
 ## Güncel Sürüm
 
-**v1.17 — Build 117**
+**v1.19 — Build 119**
 
-## v1.17 Detaylı Değişiklikler
+## v1.19 Detaylı Değişiklikler
 
-- **EKRAN AYARLARI** ayrı klasör olarak eklendi.
-- Ekran yönü ve touch kalibrasyonu Genel Ayarlar'dan bu klasöre taşındı.
-- Touch durumu ekranda görülebiliyor.
-- Ekran parlaklığı mevcut backlight bağlantısı nedeniyle `SABİT 3.3V` olarak gösteriliyor. Gerçek parlaklık kontrolü için PWM backlight donanımı gerekiyor.
-- Yardım ve Hakkında metinleri biraz küçültülüp daha kompakt hale getirildi.
-- Metin alanı scroll oklarının önünde bitiyor, yazılar artık okların altında kalmıyor.
-- Kelimeler ortadan bölünmeden alt satıra geçiyor.
-- `AMAÇ:`, `ENCODER:`, `WIFI AYARLARI:` gibi başlık/prefix bölümleri kırmızı gösteriliyor.
-- Hakkında ekranındaki **Adil Özkan özel teşekkür bölümü** tamamen kırmızı gösteriliyor.
-- GitHub README sürüm geçmişi artık **en yeni sürümden en eski sürüme doğru** sıralanıyor.
+- Ses komutları tek bir zamanlayıcıdan gönderiliyor. Eski ses durmadan başka profilin ses seviyesi uygulanmıyor; oynatım sırasında gecikmiş volume guard komutları kaldırıldı.
+- Oyun efektleri, spiker ve müzik ses seviyeleri bağımsız kalıyor. Pil uyarıları efektler tarafından kesilmiyor.
+- **Ayarlar → Genel Ayarlar → Encoder Yönü → Normal / Ters** eklendi. NVS'de kalıcı.
+- PCB pinleri ve 0041–0115 anons haritası değişmedi.
+- 40 efekt dosyası aktif RMS seviyesine göre dengelendi; kişisel konuşma dosyaları için isteğe bağlı ayrı FFmpeg aracı var.
+- Tam firmware derlemesi ve gerçek cihaz testi henüz yapılmadı.
 
 ## OTA Adresleri
 
@@ -34,6 +30,45 @@ https://raw.githubusercontent.com/tuka50/tuka-game-update/main/firmware/TUKA_Gam
 ## Sürüm Geçmişi — En Yeniden Eskiye
 
 ```text
+v1.19
+-----
+- DFPlayer ses komutlari tek bir bloklamayan zamanlayiciya alindi (85 ms minimum komut araligi).
+- Parca basladiktan sonra tekrar tekrar ses seviyesi yazan volume guard kaldirildi.
+- Profil degisiminde eski ses durdurulur, yeni EQ ve ses seviyesi ayarlanir, sonra PLAY gonderilir.
+- Ayni profilde degismeyen EQ/volume komutlari tekrarlanmaz; efekt, spiker ve muzik ses ayarlari ayri kalir.
+- Pil uyarisi sirasinda efektlerin anonsu ezmesi onlendi; eski ses bitis mesajlari icin gecis filtresi eklendi.
+- Anons kuyrugu, yeni kritik zincir ve tekrar oyun durumlari icin duzenlendi.
+- Genel Ayarlar: ENCODER YONU (NORMAL/TERS), 4 dil, tukacfg NVS encrev anahtari ile kalici.
+- PCB pinleri, ses numaralari 0041-0115 ve mevcut kullanici ayarlari degismedi.
+- 0001-0040 efektleri aktif RMS olcumune gore dengelendi; kullanici anonslari icin istege bagli FFmpeg araci eklendi.
+- Gercek ESP32 derlemesi ve donanim testi yapilmadi. Kullanici anons MP3'leri mevcut degil.
+
+v1.18
+-----
+- Nihai PCB pin plani firmware'e uygulandi.
+- P1 GPIO34, P2 GPIO35; harici 10K pull-up zorunlu. Firmware INPUT kullanir.
+- TFT/Touch SPI: CS32, DC33, MOSI25, SCK26, MISO27, Touch CS14.
+- Touch IRQ kaldirildi; polling devam eder.
+- Encoder A17, B16, SW4.
+- DFPlayer ESP RX21 / TX22; DFPlayer RX hattinda 3.3K seri direnc.
+- Pil ADC GPIO36/VP'ye tasindi; 100K/100K + 100nF filtre.
+- 0041-0115 yeni konusma/anons haritasi eksiksiz tanimlandi.
+- Eski 0041 dusuk pil gongu kaldirildi; 0041 artik acilis karsilamasi.
+- Dusuk pil anonslari 0110, kritik pil anonsu 0111 oldu.
+- Spiker anons kuyrugu eklendi; coklu anonslar birbirinin ustune binmeden zincirlenir.
+- Opsiyonel anonslar oyun akislarina dagitildi:
+  oyun tanitimlari, CPU modu, tur gecisleri, iyi/kotu atis, refleks, replay,
+  oyun sonu ovgusu, Wi-Fi ve OTA olaylari.
+- Refleks Duellosu GO anonsu gorsel zaman olcumunu geciktirmeden seslendirilir.
+- Hedef Vurusu Harika Atis / Iska anonslari eklendi.
+- Hafiza oyununda Sira Sende / Dogru / Devam / Yanlis / Rekor anonslari eklendi.
+- Hiz Yarisi yarida Haydi Daha Hizli anonsu bir kez calar.
+- Refleks Avi dogru/erken basma anonslari eklendi.
+- Replay: Bir Tur Daha + Yeni Oyun + Tekrar Hazirlan + Haydi Basliyoruz zinciri.
+- OTA yeni surum bulundu / tamamlandi ve Wi-Fi baglandi / kesildi anonslari eklendi.
+- SD kart icin 0001-0040 SFX dosyalari MP3 olarak pakete hazir eklendi.
+- SD kart dogrulama BAT/PowerShell araci eklendi.
+
 v1.17
 -----
 - GitHub README surum gecmisi ters kronolojik yapildi:
