@@ -1,8 +1,8 @@
-﻿{
-    "version":  "1.17",
-    "build":  117,
+{
+    "version":  "1.19",
+    "build":  119,
     "url":  "https://raw.githubusercontent.com/tuka50/tuka-game-update/main/firmware/TUKA_GameSystem_latest.bin",
-    "size":  1299088,
-    "sha256":  "25100c1ae77e75984aeed7f5375d15fbfe55af1b12c6281cc5c36b10c171a130",
-    "notes":  "Ekran Ayarlari, Yardim/Hakkinda layout-renk duzeltmeleri ve ters kronolojik README."
+    "size":  1301888,
+    "sha256":  "40ed01d6f711ba9a48cd0af929ed1a501817ef6db6acff130a1b434f1cf3d4bd",
+    "notes":  "DFPlayer tek komut zamanlayicisi, ses dengesi ve kalici encoder yonu."
 }
