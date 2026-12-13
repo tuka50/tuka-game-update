@@ -1,8 +1,8 @@
 {
-    "version":  "1.19",
-    "build":  119,
+    "version":  "1.22",
+    "build":  122,
     "url":  "https://raw.githubusercontent.com/tuka50/tuka-game-update/main/firmware/TUKA_GameSystem_latest.bin",
-    "size":  1301888,
-    "sha256":  "40ed01d6f711ba9a48cd0af929ed1a501817ef6db6acff130a1b434f1cf3d4bd",
-    "notes":  "DFPlayer tek komut zamanlayicisi, ses dengesi ve kalici encoder yonu."
+    "size":  1303392,
+    "sha256":  "50db50554e74300fb7357531d887a08b81bf057d05086832f2071566a54bbef9",
+    "notes":  "Anons sureleri ve ses akisi duzenlemeleri (TEST)."
 }
