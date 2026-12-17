@@ -4,9 +4,48 @@ ESP32 tabanlı **TUKA Game System** firmware ve OTA güncelleme deposu.
 
 ## Güncel Sürüm
 
-**v1.19 — Build 119**
+**v1.23 — Build 123 (USB test)**
 
-## v1.19 Detaylı Değişiklikler
+- Wi-Fi: 12 ag profili, basarili baglanti sonrasi kalici kayit; eski tek profil aktarimi, en guclu gorunen aga baglanma, basarisinda digerlerini deneme, asenkron tarama.
+- Kayitli Aglar: sinyal seviyesi (dBm), yesil bagli / gri gorunmeyen, manuel baglan ve Agi Unut. Wi-Fi ac/kapat kalici.
+- 0114 yalniz yeni kayitli olmayan ağa ilk basarili baglanti veya Wi-Fi kapat/ac sonrasi; her baglantida Sistem cevrimici 0041. Tek DFPlayer dolu ise anons siraya alinir. Kullanici 0041 anonsunu onayladi.
+- Dokunmatik klavye: EC11 ile karakter, mod, ikon, sil, bosluk, kaydet/baglan ve geri; sari secim cercevesi. Rusca oyuncu adi Kiril, Wi-Fi sifresi Latin. Dil her acilista TR.
+- GPIO19 aktif HIGH 5 kHz PWM, ekran parlakligi %10-100 (5 adim), kalici ayar; ekran yonu Duz/Ters, Genel Ayarlar ve Ekran Ayarlarinda.
+- Pil <%10: ekran %30; >%50: kaydedilen parlakliga don; %10-50 arasi son durum korunur. Tasarruf durumu reset sonrasinda da hatirlanir.
+- Dusuk pil / kritik pil uyarisi ekran basliginda oyun ve klavye dahil; ses uyarisi oyun sirasinda da calar, zorunlu oyun anonslarini kesmez. Mevcut ses/spiker kapatma ayarlari korunur. %9-2 her seviyede bir kez, <=%1 her 10 sn.
+- Pil ADC orneklemesi oyun dongusune yayildi; uzun sure butona basmak olcumu engellemez. Mevcut LED serit parlaklik tasarrufu korunur.
+- Build 123, GPIO19 disinda pin plani ve v1.22 ayarlari/istatistikleri korunur. GitHub BAT/PS1, README ve kümülatif CHANGELOG dahildir.
+- USB test surumu. Tam ESP32 derlemesi ve fiziksel cihaz testi yapilmadi. Secili C++ fonksiyonlari host ortaminda test edildi.
+
+## v1.22 önceki değişiklikler
+
+v1.22 (test)
+-----
+- 0041–0115 arasındaki 75 MP3 anonsun ölçülen süreleri ANONS_SURELERI.h dosyasına işlendi; ölçüm tablosu CSV olarak eklendi.
+- DFPlayer erken bitiş bildirimleri ölçülen süre dolmadan kabul edilmez; zaman aşımı toleransı 500 ms.
+- Tek kişilik LED Tenis girişinde oyuncu/CPU anons zinciri ve hazırlık anonsları düzenlendi.
+- İki oyuncu hazır olduğunda ortak hazır anonsu için bekleyen durum eklendi.
+- Oyuncu hazırlığı sırasında arka plan müziğinin yeniden başlaması engellendi.
+- Pil uyarılarında ölçülen süre ve 500 ms tolerans kullanılır.
+- PCB pinleri ve mevcut ayarlar korundu. Build 122.
+- Anons konuşma içerikleri ve fiziksel cihaz davranışı doğrulanmadı; derleme testi yapılmadı.
+
+## v1.21 önceki değişiklikler
+
+v1.21 (test)
+-----
+- Sahada denenmis v1.19 kaynak kodu temel alindi; v1.20 ayri tani surumu olarak kaldi.
+- Acilis anonsu kaldirildi. Yalniz kararli Wi-Fi baglantisinda 0114 bir kez; acilis muzigi ilk baglanti denemesi sonrasinda.
+- Hazirlik: yeni fiziksel birakma/basma, 25 ms filtre, eski kesme olaylari temizlenir. CPU modunda insan tarafini oyuncu secer.
+- LED Tenis girisi kisaltildi. Geri sayim sadece hazir oyuncular sonrasinda.
+- Her golden sonra yeni servis icin insan (1P) veya gol yiyen taraf (2P) tusuna basmali.
+- Top sinirlandirma, tekrar puan engeli, mac sonu LED temizligi tek sefer, kazanan anonsu oncelikli.
+- Anons sureleri icin ffprobe araci; gercek 0041-0115 dosyalari yuklenmediginden varsayilan sureler henuz tahmini.
+- PCB pinleri, ses numaralari, encoder ayari ve NVS korunur. Diger oyunlarin giris/galibiyet zincirleri kisaltildi.
+- Derleme ve donanim testi yapilmadi; USB ile deneme onerilir.
+
+## v1.19 önceki değişiklikler
+
 
 - Ses komutları tek bir zamanlayıcıdan gönderiliyor. Eski ses durmadan başka profilin ses seviyesi uygulanmıyor; oynatım sırasında gecikmiş volume guard komutları kaldırıldı.
 - Oyun efektleri, spiker ve müzik ses seviyeleri bağımsız kalıyor. Pil uyarıları efektler tarafından kesilmiyor.
@@ -30,6 +69,32 @@ https://raw.githubusercontent.com/tuka50/tuka-game-update/main/firmware/TUKA_Gam
 ## Sürüm Geçmişi — En Yeniden Eskiye
 
 ```text
+v1.22 (test)
+-----
+- 0041–0115 arasındaki 75 MP3 anonsun ölçülen süreleri ANONS_SURELERI.h dosyasına işlendi; ölçüm tablosu CSV olarak eklendi.
+- DFPlayer erken bitiş bildirimleri ölçülen süre dolmadan kabul edilmez; zaman aşımı toleransı 500 ms.
+- Tek kişilik LED Tenis girişinde oyuncu/CPU anons zinciri ve hazırlık anonsları düzenlendi.
+- İki oyuncu hazır olduğunda ortak hazır anonsu için bekleyen durum eklendi.
+- Oyuncu hazırlığı sırasında arka plan müziğinin yeniden başlaması engellendi.
+- Pil uyarılarında ölçülen süre ve 500 ms tolerans kullanılır.
+- PCB pinleri ve mevcut ayarlar korundu. Build 122.
+- Anons konuşma içerikleri ve fiziksel cihaz davranışı doğrulanmadı; derleme testi yapılmadı.
+
+v1.21 (test)
+-----
+- Sahada denenmis v1.19 kaynak kodu temel alindi; v1.20 ayri tani surumu olarak kaldi.
+- Acilis anonsu kaldirildi. Yalniz kararli Wi-Fi baglantisinda 0114 bir kez; acilis muzigi ilk baglanti denemesi sonrasinda.
+- Hazirlik: yeni fiziksel birakma/basma, 25 ms filtre, eski kesme olaylari temizlenir. CPU modunda insan tarafini oyuncu secer.
+- LED Tenis girisi kisaltildi. Geri sayim sadece hazir oyuncular sonrasinda.
+- Her golden sonra yeni servis icin insan (1P) veya gol yiyen taraf (2P) tusuna basmali.
+- Top sinirlandirma, tekrar puan engeli, mac sonu LED temizligi tek sefer, kazanan anonsu oncelikli.
+- Anons sureleri icin ffprobe araci; gercek 0041-0115 dosyalari yuklenmediginden varsayilan sureler henuz tahmini.
+- PCB pinleri, ses numaralari, encoder ayari ve NVS korunur. Diger oyunlarin giris/galibiyet zincirleri kisaltildi.
+- Derleme ve donanim testi yapilmadi; USB ile deneme onerilir.
+
+v1.20 (ayrı teşhis sürümü; bu sürümün tabanı değildir)
+- DFPlayer zamanlaması, TFT SPI hızı ve seri monitör tanı kayıtları.
+
 v1.19
 -----
 - DFPlayer ses komutlari tek bir bloklamayan zamanlayiciya alindi (85 ms minimum komut araligi).
@@ -306,7 +371,7 @@ v1.8
 - Hayalet touch icin IRQ + Z basinc + coklu ornek + koordinat dagilim filtresi.
 - Press stable / release guard.
 - Touch kalibrasyonu IRQ kontrollu.
-- OTA sifresi tuka5050.
+- OTA sifresi [yerel OTA sifresi].
 
 v1.7
 ----
@@ -409,3 +474,10 @@ PROTOTIP DONEMI - ESP8266 / NODEMCU (v1.0 ONCESI)
 - TFT flicker, encoder yonu ve buton gecikmeleri ilk prototipte ele alindi.
 - Oyun icinde topa vuruldugunda beklemeden karsi yone donme ana hedef oldu.
 ```
+
+
+### v1.23 - OTA bolum tablosu duzeltmesi
+- ESP32 4 MB Flash: Tools > Partition Scheme > Minimal SPIFFS (1.9MB APP with OTA/190KB SPIFFS).
+- Uygulama/OTA bolumu: 1.966.080 bayt (0x1E0000). GitHub hazirlama siniri buna gore guncellendi.
+- Ilk gecis USB ile yapilmalidir. Eski 1.310.720 baytlik OTA bolumu bu firmware'i alamaz.
+- Kaynak INO, anonslar ve surum/build (1.23/123) degismedi. Tam derleme ve Windows BAT testi yapilmadi.

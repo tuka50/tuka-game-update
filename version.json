@@ -1,8 +1,8 @@
 {
-    "version":  "1.22",
-    "build":  122,
+    "version":  "1.23",
+    "build":  123,
     "url":  "https://raw.githubusercontent.com/tuka50/tuka-game-update/main/firmware/TUKA_GameSystem_latest.bin",
-    "size":  1303392,
-    "sha256":  "50db50554e74300fb7357531d887a08b81bf057d05086832f2071566a54bbef9",
-    "notes":  "Anons sureleri ve ses akisi duzenlemeleri (TEST)."
+    "size":  1323136,
+    "sha256":  "447fa1c3def26f97bc7ffcdc81064a07a36db6da9065aa5be1f75ce3e09b150a",
+    "notes":  "Coklu Wi-Fi, GPIO19 ekran PWM, encoder klavye, pil tasarrufu ve uyarilari (TEST). Ilk gecis USB: Minimal SPIFFS 1.9MB OTA."
 }
