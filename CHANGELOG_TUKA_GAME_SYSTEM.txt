@@ -479,3 +479,12 @@ v1.27 — Build 127
 - Wi-Fi aç/kapat ilk satırda. Otomatik kapatma ve ağ kayıtları korunur.
 - Refleks Avı ve Reaksiyon Düellosu için doğru insan vuruşlarında en fazla 200 ms ise övgü anonsu. Normal isabette puan efekti, maç sonunda galibiyet anonsu öncelikli.
 - Sürüm ve derleme dosyalarından TEST son eki kaldırıldı. Mevcut SD kart içeriği kullanılır.
+
+v1.28 — Build 128
+- Ana menüde Ayarlar altında Sistem Bilgileri. Enkoder ile sayfa seç, kısa basarak aç. 5/6 Donanım Testi, 6/6 Son Güncelleme. Son güncelleme notları cihazda çalışan sürüme aittir.
+- Canlı CPU frekansı, çekirdekler, RAM, Flash, OTA, ağ, pil, çalışma süresi, görevler, ekran ve LED bilgileri. CPU yükü yalnızca FreeRTOS çalışma süresi istatistikleri varsa ölçülür. N/A ölçüm yok demektir. LOOP uygulama döngü hızıdır.
+- Testte basılı tutulan oyuncu tuşunun tarafında 6 LED takım renginde yanar. P1 GPIO34 ve P2 GPIO35 için HIGH serbest, LOW basılı. Yanındaki sayı kabul edilen basışlardır. Taraf değişiminde ekrandaki takım rengini izle. Her iki girişte harici 10 kΩ pull-up gerekir.
+- Enkoder dönüşü ve kısa tıklamalar, dokunmatik X/Y ve dokunma adedi gösterilir. Ekran testi için renk şeridine dokun. Dokunarak veya kısa basarak renk değiştir. Uzun basarak çık.
+- Kaçan buton kenarlarına karşı pin örnekleme ve teniste kısa servis basışları. Hakkında sayfasında daha okunaklı yazı.
+
+v1.28 Build 128 — Font düzeltmesi: FreeSans isteğe bağlıdır. Bulunamazsa Hakkında ekranı 2x yerleşik yazı tipini kullanır.

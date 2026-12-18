@@ -4,6 +4,15 @@ ESP32 tabanlı **TUKA Game System** firmware ve OTA güncelleme deposu.
 
 ## Güncel Sürüm
 
+v1.28 — Build 128
+- Ana menüde Ayarlar altında Sistem Bilgileri. Enkoder ile sayfa seç, kısa basarak aç. 5/6 Donanım Testi, 6/6 Son Güncelleme. Son güncelleme notları cihazda çalışan sürüme aittir.
+- Canlı CPU frekansı, çekirdekler, RAM, Flash, OTA, ağ, pil, çalışma süresi, görevler, ekran ve LED bilgileri. CPU yükü yalnızca FreeRTOS çalışma süresi istatistikleri varsa ölçülür. N/A ölçüm yok demektir. LOOP uygulama döngü hızıdır.
+- Testte basılı tutulan oyuncu tuşunun tarafında 6 LED takım renginde yanar. P1 GPIO34 ve P2 GPIO35 için HIGH serbest, LOW basılı. Yanındaki sayı kabul edilen basışlardır. Taraf değişiminde ekrandaki takım rengini izle. Her iki girişte harici 10 kΩ pull-up gerekir.
+- Enkoder dönüşü ve kısa tıklamalar, dokunmatik X/Y ve dokunma adedi gösterilir. Ekran testi için renk şeridine dokun. Dokunarak veya kısa basarak renk değiştir. Uzun basarak çık.
+- Kaçan buton kenarlarına karşı pin örnekleme ve teniste kısa servis basışları. Hakkında sayfasında daha okunaklı yazı.
+
+## v1.27
+
 v1.27 — Build 127
 
 - Üst çubukta sağda pil ve yüzde, solunda bağlantı simgesi. Ağ bağlantısı yokken kırmızı X, Wi-Fi kapalıyken simge yok.
@@ -525,3 +534,5 @@ PROTOTIP DONEMI - ESP8266 / NODEMCU (v1.0 ONCESI)
 - Uygulama/OTA bolumu: 1.966.080 bayt (0x1E0000). GitHub hazirlama siniri buna gore guncellendi.
 - Ilk gecis USB ile yapilmalidir. Eski 1.310.720 baytlik OTA bolumu bu firmware'i alamaz.
 - Kaynak INO, anonslar ve surum/build (1.23/123) degismedi. Tam derleme ve Windows BAT testi yapilmadi.
+
+v1.28 Build 128 — Font düzeltmesi: FreeSans isteğe bağlıdır. Bulunamazsa Hakkında ekranı 2x yerleşik yazı tipini kullanır.

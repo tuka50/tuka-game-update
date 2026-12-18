@@ -1,8 +1,8 @@
 {
-    "version":  "1.27",
-    "build":  127,
+    "version":  "1.28",
+    "build":  128,
     "url":  "https://raw.githubusercontent.com/tuka50/tuka-game-update/main/firmware/TUKA_GameSystem_latest.bin",
-    "size":  1326112,
-    "sha256":  "b41693593f24d1dc1b226c4cdabd59102846a1c5579a0bebe9a95df619f12520",
-    "notes":  "v1.27: Wi-Fi durum simgesi, ilk satirda Wi-Fi kontrolu, hizli insan vuruslarina ozel refleks anonsu."
+    "size":  1339840,
+    "sha256":  "824f4cc08c195e0ca37d75fa51924b7facc7ab85de225b298e242b28ca62fa6d",
+    "notes":  "v1.28: Sistem bilgileri, donanim testi, son guncelleme notlari, oyuncu tuslari ve Hakkinda ekrani."
 }
