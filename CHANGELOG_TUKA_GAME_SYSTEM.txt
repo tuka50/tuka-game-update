@@ -472,3 +472,10 @@ v1.26 TEST — Build 126
 - Hazır ekranındaki ANONS yazısı kaldırıldı. Sesler korunur.
 - Refleks Avı 12 hedefte 6 mavi ve 6 kırmızı kullanır. Aynı renk tekrar edebilir. Uzun dönüşümlü seriler sınırlıdır.
 - Gun 0121–0130, Arcade 0131–0140, Retro 0141–0150. SD ek paketinin mp3 klasöründeki 30 dosyayı kartın mevcut /mp3 klasörüne ekle. Aynı numaralar kullanımdaysa önce yedekle. Eski efektler ve anonsları silme. Ses Ayarları > Ses Stili ile seç.
+
+v1.27 — Build 127
+
+- Üst çubukta sağda pil ve yüzde, solunda bağlantı simgesi. Ağ bağlantısı yokken kırmızı X, Wi-Fi kapalıyken simge yok.
+- Wi-Fi aç/kapat ilk satırda. Otomatik kapatma ve ağ kayıtları korunur.
+- Refleks Avı ve Reaksiyon Düellosu için doğru insan vuruşlarında en fazla 200 ms ise övgü anonsu. Normal isabette puan efekti, maç sonunda galibiyet anonsu öncelikli.
+- Sürüm ve derleme dosyalarından TEST son eki kaldırıldı. Mevcut SD kart içeriği kullanılır.

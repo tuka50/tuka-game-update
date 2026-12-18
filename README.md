@@ -4,6 +4,15 @@ ESP32 tabanlı **TUKA Game System** firmware ve OTA güncelleme deposu.
 
 ## Güncel Sürüm
 
+v1.27 — Build 127
+
+- Üst çubukta sağda pil ve yüzde, solunda bağlantı simgesi. Ağ bağlantısı yokken kırmızı X, Wi-Fi kapalıyken simge yok.
+- Wi-Fi aç/kapat ilk satırda. Otomatik kapatma ve ağ kayıtları korunur.
+- Refleks Avı ve Reaksiyon Düellosu için doğru insan vuruşlarında en fazla 200 ms ise övgü anonsu. Normal isabette puan efekti, maç sonunda galibiyet anonsu öncelikli.
+- Sürüm ve derleme dosyalarından TEST son eki kaldırıldı. Mevcut SD kart içeriği kullanılır.
+
+## Önceki sürümler
+
 v1.26 TEST — Build 126
 - P1/P2 için ilk basış anı korunur. Yeniden basış için 25 ms kararlı bırakma ve ilk basıştan itibaren 45 ms gerekir.
 - Hafıza gösterimi 750 ms, aralık 375 ms. Eski kısa süreler ilk geçişte 750 ms olur. 400–1500 ms arasında 50 ms adımla değiştirilebilir.

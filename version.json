@@ -1,8 +1,8 @@
 {
-    "version":  "1.26",
-    "build":  126,
+    "version":  "1.27",
+    "build":  127,
     "url":  "https://raw.githubusercontent.com/tuka50/tuka-game-update/main/firmware/TUKA_GameSystem_latest.bin",
-    "size":  1325584,
-    "sha256":  "30444b7191d94e27f6675d62dd529c64cc86ce1585d8093e5fcdc399c3f21c8a",
-    "notes":  "v1.26: P1/P2 filtre, hafiza, refleks, Gun Arcade Retro. Yeni efektler icin SD 0121-0150 gerekir."
+    "size":  1326112,
+    "sha256":  "b41693593f24d1dc1b226c4cdabd59102846a1c5579a0bebe9a95df619f12520",
+    "notes":  "v1.27: Wi-Fi durum simgesi, ilk satirda Wi-Fi kontrolu, hizli insan vuruslarina ozel refleks anonsu."
 }
