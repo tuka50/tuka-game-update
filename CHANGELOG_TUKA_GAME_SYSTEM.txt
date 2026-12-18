@@ -465,3 +465,10 @@ v1.25 TEST — Build 125
 - Kaydırarak değiştirilen ayarlar son değişiklikten 600 ms sonra topluca saklanır. Kaydetme tamamlanmadan enerji kesilirse son değişiklik kaybolabilir.
 - Wi-Fi durum kontrolü 50 ms aralıklı. Menü satırları ortak çizim kodunu kullanır. Yardım metinleri ayrı C++ dosyasındadır. Eski ayar dönüştürme kodu korunur.
 - Tam ESP32 derlemesi ve fiziksel cihaz testi bekleniyor. Bu pakette hazır BIN yok.
+
+v1.26 TEST — Build 126
+- P1/P2 için ilk basış anı korunur. Yeniden basış için 25 ms kararlı bırakma ve ilk basıştan itibaren 45 ms gerekir.
+- Hafıza gösterimi 750 ms, aralık 375 ms. Eski kısa süreler ilk geçişte 750 ms olur. 400–1500 ms arasında 50 ms adımla değiştirilebilir.
+- Hazır ekranındaki ANONS yazısı kaldırıldı. Sesler korunur.
+- Refleks Avı 12 hedefte 6 mavi ve 6 kırmızı kullanır. Aynı renk tekrar edebilir. Uzun dönüşümlü seriler sınırlıdır.
+- Gun 0121–0130, Arcade 0131–0140, Retro 0141–0150. SD ek paketinin mp3 klasöründeki 30 dosyayı kartın mevcut /mp3 klasörüne ekle. Aynı numaralar kullanımdaysa önce yedekle. Eski efektler ve anonsları silme. Ses Ayarları > Ses Stili ile seç.

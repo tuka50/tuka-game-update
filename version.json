@@ -1,8 +1,8 @@
 {
-    "version":  "1.25",
-    "build":  125,
+    "version":  "1.26",
+    "build":  126,
     "url":  "https://raw.githubusercontent.com/tuka50/tuka-game-update/main/firmware/TUKA_GameSystem_latest.bin",
-    "size":  1325104,
-    "sha256":  "cb4ea3fd8313a49d38a0aec5b580b296be169d8b054d004192e1873aea0f4db7",
-    "notes":  "v1.25: 30s otomatik Wi-Fi kapatma, bekleme, LED uyanisi ve ortak ayar kodu. Minimal SPIFFS OTA."
+    "size":  1325584,
+    "sha256":  "30444b7191d94e27f6675d62dd529c64cc86ce1585d8093e5fcdc399c3f21c8a",
+    "notes":  "v1.26: P1/P2 filtre, hafiza, refleks, Gun Arcade Retro. Yeni efektler icin SD 0121-0150 gerekir."
 }

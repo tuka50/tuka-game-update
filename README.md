@@ -4,6 +4,15 @@ ESP32 tabanlı **TUKA Game System** firmware ve OTA güncelleme deposu.
 
 ## Güncel Sürüm
 
+v1.26 TEST — Build 126
+- P1/P2 için ilk basış anı korunur. Yeniden basış için 25 ms kararlı bırakma ve ilk basıştan itibaren 45 ms gerekir.
+- Hafıza gösterimi 750 ms, aralık 375 ms. Eski kısa süreler ilk geçişte 750 ms olur. 400–1500 ms arasında 50 ms adımla değiştirilebilir.
+- Hazır ekranındaki ANONS yazısı kaldırıldı. Sesler korunur.
+- Refleks Avı 12 hedefte 6 mavi ve 6 kırmızı kullanır. Aynı renk tekrar edebilir. Uzun dönüşümlü seriler sınırlıdır.
+- Gun 0121–0130, Arcade 0131–0140, Retro 0141–0150. SD ek paketinin mp3 klasöründeki 30 dosyayı kartın mevcut /mp3 klasörüne ekle. Aynı numaralar kullanımdaysa önce yedekle. Eski efektler ve anonsları silme. Ses Ayarları > Ses Stili ile seç.
+
+## v1.25
+
 v1.25 TEST — Build 125
 
 - Wi-Fi ayarlarında ikinci sayfada Otomatik WiFi Kapatma. Varsayılan kapalı. Tercih saklanır. Açılıştan 30 saniye sonra Wi-Fi bir kez kapanır, kayıtlı ağlar ve açılış tercihi korunur. 30 saniye geçtikten sonra etkinleştirilirse sonraki açılışta uygulanır. OTA sırasında kapanış ertelenir. Manuel açılan Wi-Fi süre dolduktan sonra açık kalır.
