@@ -4,6 +4,32 @@ ESP32 tabanlı **TUKA Game System** firmware ve OTA güncelleme deposu.
 
 ## Güncel Sürüm
 
+v1.25 TEST — Build 125
+
+- Wi-Fi ayarlarında ikinci sayfada Otomatik WiFi Kapatma. Varsayılan kapalı. Tercih saklanır. Açılıştan 30 saniye sonra Wi-Fi bir kez kapanır, kayıtlı ağlar ve açılış tercihi korunur. 30 saniye geçtikten sonra etkinleştirilirse sonraki açılışta uygulanır. OTA sırasında kapanış ertelenir. Manuel açılan Wi-Fi süre dolduktan sonra açık kalır.
+- Bluetooth başlatılmaz. Menülerde 30 saniye işlem yapılmazsa şerit söner ve ekran en fazla %25 olur. Enkoder, dokunma veya oyuncu tuşuyla normal parlaklık ve sırayla menü animasyonu geri gelir. Oyun ekranı ve OTA bu beklemenin dışındadır. Müzik ayarları değişmedi.
+- Düşük pil uyarısı %20, ekran tasarrufu %10 altı ve geri dönüş %50 üzeri olarak korundu.
+- Kaydırarak değiştirilen ayarlar son değişiklikten 600 ms sonra topluca saklanır. Kaydetme tamamlanmadan enerji kesilirse son değişiklik kaybolabilir.
+- Wi-Fi durum kontrolü 50 ms aralıklı. Menü satırları ortak çizim kodunu kullanır. Yardım metinleri ayrı C++ dosyasındadır. Eski ayar dönüştürme kodu korunur.
+- Tam ESP32 derlemesi ve fiziksel cihaz testi bekleniyor. Bu pakette hazır BIN yok.
+
+## v1.24
+
+v1.24 TEST — Build 124
+
+- GPIO19 tam parlaklıkta sabit HIGH, diğer seviyelerde 25 kHz / 10 bit PWM. Pin dizilimi değişmedi.
+- Ses, genel ayarlar, ekran ve oyun değerlerinde satır güncellemesi. Klavye hareketinde iki tuş çerçevesi ve yazarken önizleme güncellenir.
+- Hazır ekranında giriş anonsu sırasındaki iki buton da saklanır. Takım renklerinde 4 piksel çerçeve.
+- Pil uyarısı %20 dahil başlar. %20–2 arası yüzde başına bir kez, %1 ve altında 10 saniyede bir. Ses ve spiker açık olmalı. Ekran tasarrufu <%10 ve geri dönüş >%50.
+- Mod ve CPU zorluğu tüm oyunlarda ortak kaydedilir. Oyunun ayarlarında Kolay, Normal, Zor veya Deli seçilir. Hazır ekranında bastığın taraf sana ait olur.
+- Reaksiyon ve Refleks Avı için tepki süresi, Hız Yarışı ve Halat için basış temposu, Hedef için nişan sapması ayarlanır.
+- Hafıza için SOLO veya 1P CPU seçilir. İki renk tuşunu da kullan. Başarılı diziyi CPU tekrarlar. İlk hata yapan kaybeder.
+- Hakkında iletişim adresi tuka3d@hotmail.com olarak değişti.
+- GitHub BAT, sürüme uygun .ino.bin dosyasını masaüstünde ve build altında arar. Birden fazla aday varsa elle seçim ister.
+- 4 MB ESP32 Dev Module için Minimal SPIFFS (1.9MB APP with OTA/190KB SPIFFS). Eski küçük bölümden ilk geçiş USB ile.
+
+## Önceki sürümler
+
 **v1.23 — Build 123 (USB test)**
 
 - Wi-Fi: 12 ag profili, basarili baglanti sonrasi kalici kayit; eski tek profil aktarimi, en guclu gorunen aga baglanma, basarisinda digerlerini deneme, asenkron tarama.
