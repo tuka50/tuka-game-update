@@ -1,8 +1,8 @@
 {
-    "version":  "1.28",
-    "build":  128,
+    "version":  "1.29",
+    "build":  129,
     "url":  "https://raw.githubusercontent.com/tuka50/tuka-game-update/main/firmware/TUKA_GameSystem_latest.bin",
-    "size":  1339840,
-    "sha256":  "824f4cc08c195e0ca37d75fa51924b7facc7ab85de225b298e242b28ca62fa6d",
-    "notes":  "v1.28: Sistem bilgileri, donanim testi, son guncelleme notlari, oyuncu tuslari ve Hakkinda ekrani."
+    "size":  1339024,
+    "sha256":  "cc4a8e71ec31f551d9dd8e48230ce5eb35ac29cc4840f12b77a2bcd12d5d13b1",
+    "notes":  "v1.29: Lazer Savasi ve Kale Savunmasi. 1P CPU / 2P."
 }

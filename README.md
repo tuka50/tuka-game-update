@@ -4,6 +4,14 @@ ESP32 tabanlı **TUKA Game System** firmware ve OTA güncelleme deposu.
 
 ## Güncel Sürüm
 
+v1.29 — Build 129
+Hafıza oyununun yerine Lazer Savaşı ve Kale Savunması eklendi. 1P CPU veya 2P seçilebilir. Zorluk dört seviyeli ve ortaktır. Her iki oyun da mevcut efektleri kullanır.
+Lazer: 5 can. Kısa basıp bırak. Güçlü atış için uçtaki beyaz ışıkları bekle ve bırak. Güçlü atış 2 hasar verir. Atışlar çarpışınca güçleri birbirinden düşer. Turuncu göstergeler dolunca soğumayı bekle.
+Kale: 10 can. Turuncu saldırı yeşil alana yaklaştığında bas. Beyaz kalkan kısa süre açık kalır. Yeniden basmak için yeşili bekle. Saldırı sıklığı giderek artar.
+Aynı anda son canlar giderse tek canla devam edilir. Enkoder kısa basış duraklatır, uzun basış menüye döner. SD kart değişikliği gerekmez.
+
+## Önceki sürümler
+
 v1.28 — Build 128
 - Ana menüde Ayarlar altında Sistem Bilgileri. Enkoder ile sayfa seç, kısa basarak aç. 5/6 Donanım Testi, 6/6 Son Güncelleme. Son güncelleme notları cihazda çalışan sürüme aittir.
 - Canlı CPU frekansı, çekirdekler, RAM, Flash, OTA, ağ, pil, çalışma süresi, görevler, ekran ve LED bilgileri. CPU yükü yalnızca FreeRTOS çalışma süresi istatistikleri varsa ölçülür. N/A ölçüm yok demektir. LOOP uygulama döngü hızıdır.

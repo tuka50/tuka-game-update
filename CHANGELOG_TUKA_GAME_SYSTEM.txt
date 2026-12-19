@@ -488,3 +488,9 @@ v1.28 — Build 128
 - Kaçan buton kenarlarına karşı pin örnekleme ve teniste kısa servis basışları. Hakkında sayfasında daha okunaklı yazı.
 
 v1.28 Build 128 — Font düzeltmesi: FreeSans isteğe bağlıdır. Bulunamazsa Hakkında ekranı 2x yerleşik yazı tipini kullanır.
+
+v1.29 — Build 129
+Hafıza oyununun yerine Lazer Savaşı ve Kale Savunması eklendi. 1P CPU veya 2P seçilebilir. Zorluk dört seviyeli ve ortaktır. Her iki oyun da mevcut efektleri kullanır.
+Lazer: 5 can. Kısa basıp bırak. Güçlü atış için uçtaki beyaz ışıkları bekle ve bırak. Güçlü atış 2 hasar verir. Atışlar çarpışınca güçleri birbirinden düşer. Turuncu göstergeler dolunca soğumayı bekle.
+Kale: 10 can. Turuncu saldırı yeşil alana yaklaştığında bas. Beyaz kalkan kısa süre açık kalır. Yeniden basmak için yeşili bekle. Saldırı sıklığı giderek artar.
+Aynı anda son canlar giderse tek canla devam edilir. Enkoder kısa basış duraklatır, uzun basış menüye döner. SD kart değişikliği gerekmez.
